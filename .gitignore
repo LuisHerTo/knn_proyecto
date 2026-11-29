@@ -1,0 +1,19 @@
+# Entornos virtuales (no se suben: cada persona crea el suyo con requirements.txt)
+43/
+venv/
+.venv/
+env/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+
+# Configuración del editor y del sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Figuras de ejemplo y salidas temporales
+ejemplo/

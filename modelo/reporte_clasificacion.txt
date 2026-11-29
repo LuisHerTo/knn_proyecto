@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+  sin_riesgo      0.897     0.848     0.872       441
+      riesgo      0.796     0.859     0.826       304
+
+    accuracy                          0.852       745
+   macro avg      0.846     0.853     0.849       745
+weighted avg      0.856     0.852     0.853       745

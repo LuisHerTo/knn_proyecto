@@ -1,0 +1,5 @@
+{
+  "nombre": "K vecinos (KNN)",
+  "criterio": "f1",
+  "puntaje_cv": 0.842469301673629
+}

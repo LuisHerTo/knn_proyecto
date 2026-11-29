@@ -1,0 +1,7 @@
+modelo,cv_exactitud,cv_precision,cv_recall,cv_f1,cv_exactitud_desv,cv_precision_desv,cv_recall_desv,cv_f1_desv,prueba_exactitud,prueba_precision,prueba_recall,prueba_f1,entrenamiento_exactitud,elegido
+Árbol de decisión,0.8222,0.7971,0.7642,0.7776,0.0211,0.0521,0.0465,0.0211,0.7893,0.7561,0.7138,0.7343,0.8414,False
+Regresión logística,0.8342,0.7913,0.8048,0.7978,0.0187,0.026,0.0268,0.0233,0.8148,0.7785,0.7632,0.7708,0.8436,False
+K vecinos (KNN),0.873,0.8538,0.8334,0.8425,0.0155,0.0406,0.0205,0.0141,0.8523,0.7957,0.8586,0.8259,1.0,True
+SVM (kernel RBF),0.8698,0.8476,0.8333,0.8391,0.026,0.0521,0.0387,0.0307,0.8403,0.7955,0.8191,0.8071,0.9069,False
+Random Forest,0.8516,0.8365,0.7906,0.8124,0.0149,0.0279,0.0257,0.0185,0.8309,0.8134,0.7599,0.7857,0.8904,False
+Gradient Boosting,0.8516,0.8525,0.7686,0.8079,0.0221,0.0346,0.0362,0.0298,0.8295,0.829,0.7336,0.7784,0.8873,False

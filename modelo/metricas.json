@@ -1,0 +1,77 @@
+{
+  "modelo": "KNN",
+  "exactitud": 0.8523489932885906,
+  "precision": 0.7957317073170732,
+  "recall": 0.8585526315789473,
+  "f1": 0.8259493670886076,
+  "especificidad": 0.8480725623582767,
+  "vpn": 0.8968824940047961,
+  "exactitud_balanceada": 0.853312596968612,
+  "auc_roc": 0.9139888411504953,
+  "exactitud_entrenamiento": 1.0,
+  "validacion_cruzada": {
+    "exactitud": {
+      "media": 0.8729631877284678,
+      "desv": 0.015475312169398245
+    },
+    "precision": {
+      "media": 0.853781206476427,
+      "desv": 0.04062205788330867
+    },
+    "recall": {
+      "media": 0.8333573530294842,
+      "desv": 0.02048190948258325
+    },
+    "f1": {
+      "media": 0.842469301673629,
+      "desv": 0.014095151253565393
+    },
+    "exactitud_balanceada": {
+      "media": 0.8666914446454879,
+      "desv": 0.011944980591677886
+    },
+    "auc_roc": {
+      "media": 0.9148075267480316,
+      "desv": 0.012190614432003281
+    }
+  },
+  "n_entrenamiento": 2244,
+  "n_prueba": 745,
+  "n_grupos": 934,
+  "matriz": {
+    "VN": 374,
+    "FP": 67,
+    "FN": 43,
+    "VP": 261
+  },
+  "matriz_cv": {
+    "VN": 1199,
+    "FP": 133,
+    "FN": 152,
+    "VP": 760
+  },
+  "parametros": {
+    "metric": "manhattan",
+    "n_neighbors": 3,
+    "weights": "distance"
+  },
+  "importancia_permutacion": {
+    "densidad_f1_c1": 0.015811212994164315,
+    "densidad_f2_c2": 0.00764356668641348,
+    "dispersion_x": 0.006338149195681135,
+    "densidad_f1_c2": 0.0040084184883378135,
+    "centro_x": 0.003071822547600589,
+    "densidad_f0_c1": 0.0030436709168894403,
+    "densidad_f2_c0": 0.001118863267014314,
+    "densidad_f0_c0": 0.000390545986754276,
+    "angulo_eje": -6.327103755748853e-05,
+    "dispersion_y": -0.004511355092004118,
+    "relleno": -0.0045747770398669434,
+    "densidad_f2_c1": -0.0050771666237881315,
+    "densidad_f0_c2": -0.006867343397620854,
+    "ratio_ancho_alto": -0.0070534702623988085,
+    "relacion_dispersion": -0.008414874931651158,
+    "densidad_f1_c0": -0.009224267775754313,
+    "centro_y": -0.020718210255753412
+  }
+}
